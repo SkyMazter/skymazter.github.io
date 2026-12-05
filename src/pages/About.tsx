@@ -6,6 +6,10 @@ const About = () => {
     <div className="container">
       <MobileNav />
       <Nav />
+
+      <div className="row">
+        <h1>Hi, I'm Oscar!</h1>
+      </div>
     </div>
   );
 };
